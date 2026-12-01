@@ -48,6 +48,7 @@
   a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
   .summary { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
   .summary h2 { margin: 0; }
+  section h3 { font-size: 16px; margin: 8px 0 0; }
   .table-wrap { overflow-x: auto; }
   table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: 14px; line-height: 1.45; }
   th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--line); }
@@ -63,7 +64,7 @@
   <header>
     <span class="eyebrow">Cube Twister · Android app</span>
     <h1>Privacy Policy</h1>
-    <p class="meta">Published by Odhuno · Effective 1 November 2026</p>
+    <p class="meta">Published by Odhuno · Effective 2 December 2026</p>
   </header>
 
   <p>Cube Twister is a 3D puzzle cube game for players aged 5 and up. This policy explains what information the app uses, who receives it and the choices you have. The app does not ask you to create an account, and it does not ask for your name, email address, contacts, photos or precise location.</p>
@@ -76,10 +77,10 @@
           <tr><th>Information</th><th>Who gets it</th><th>Why</th></tr>
         </thead>
         <tbody>
-          <tr><td>Your best solve time, and whether you have seen the How to play screen</td><td><span class="tag">Stays on your phone</span></td><td>To show your personal best and skip the intro next time</td></tr>
-          <tr><td>IP address (which gives an approximate location), device and app details. <b>Not</b> the advertising ID</td><td>Google AdMob</td><td>To show child-safe, non-personalised ads, limit how often you see them, measure them and prevent fraud</td></tr>
-          <tr><td>How you interact with ads (views, taps, rewarded ads watched)</td><td>Google AdMob</td><td>Ad delivery, reporting and fraud prevention</td></tr>
-          <tr><td>Crash and performance information from the ads software</td><td>Google AdMob</td><td>Keeping ads working reliably</td></tr>
+          <tr><td>Your solve times and stats, a game in progress, your daily challenge streak and your settings</td><td><span class="tag">Stays on your device</span></td><td>To show your best times, let you carry on where you left off and remember your choices</td></tr>
+          <tr><td>IP address (which gives an approximate location), device and app details. <b>Not</b> the advertising ID</td><td>Google AdMob (Google Play version) or Unity Ads (Amazon Appstore version)</td><td>To show child-safe, non-personalised ads, limit how often you see them, measure them and prevent fraud</td></tr>
+          <tr><td>How you interact with ads (views, taps, rewarded ads watched)</td><td>Google AdMob or Unity Ads, as above</td><td>Ad delivery, reporting and fraud prevention</td></tr>
+          <tr><td>Crash and performance information from the ads software</td><td>Google AdMob or Unity Ads, as above</td><td>Keeping ads working reliably</td></tr>
         </tbody>
       </table>
     </div>
@@ -87,18 +88,30 @@
 
   <section>
     <h2>Information that stays on your device</h2>
-    <p>Cube Twister saves your best time, the number of moves in that solve and whether you have closed the How to play screen. This is stored only in the app's storage on your phone. Odhuno never receives it. Uninstalling the app, or clearing its storage in Android settings, deletes it.</p>
+    <p>Cube Twister saves, in the app's own storage on your device:</p>
+    <ul>
+      <li>your solve times, move counts and whether hints were used, for your best times and averages;</li>
+      <li>a game in progress, so you can carry on after leaving the app;</li>
+      <li>your daily challenge streak;</li>
+      <li>your settings: cube size, sound, colour letters, and whether you have seen the How to play screen.</li>
+    </ul>
+    <p>None of this leaves your device and Odhuno never receives it. Uninstalling the app, or clearing its storage in Android settings, deletes it.</p>
   </section>
 
   <section>
     <h2>Advertising</h2>
-    <p>Cube Twister is free and is paid for by ads served by Google AdMob, a service of Google LLC. The app shows a banner at the bottom of the screen, an occasional full-screen ad between games, and an optional video ad you can choose to watch in exchange for extra hint reveals.</p>
-    <p>Because children play Cube Twister, every ad request is marked as directed at children, for every player. This means:</p>
+    <p>Cube Twister is free and is paid for by ads. The app shows a banner at the bottom of the screen, an occasional full-screen ad between games, and an optional video ad you can choose to watch in exchange for extra hint reveals. Which company serves the ads depends on where you got the app:</p>
+    <ul>
+      <li><b>Google Play version:</b> Google AdMob, a service of Google LLC;</li>
+      <li><b>Amazon Appstore version</b> (Fire tablets): Unity Ads, a service of Unity Technologies.</li>
+    </ul>
+    <p>Because children play Cube Twister, every ad request is marked as directed at children, for every player, with both companies. This means:</p>
     <ul>
       <li>ads are <b>never personalised</b> and are not based on your interests or on other apps you use;</li>
       <li>only ads rated suitable for general audiences are shown;</li>
       <li>the app does <b>not</b> use or send the Android advertising ID.</li>
     </ul>
+    <h3>Google Play version: Google AdMob</h3>
     <p>To deliver these ads, the Google Mobile Ads software in the app collects and sends to Google:</p>
     <ul>
       <li>your IP address, from which an approximate location can be worked out;</li>
@@ -107,7 +120,10 @@
       <li>diagnostic information such as crash and performance data.</li>
     </ul>
     <p>Google uses this information only to deliver and measure ads, to limit how often you see the same ad and to detect fraud and abuse. Information is encrypted while it is sent. Google's handling of this information is described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> and in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
-    <p>Odhuno does not sell your information and does not receive personal information about you from Google. AdMob gives us only combined reports, such as how many ads were shown.</p>
+    <h3>Amazon Appstore version: Unity Ads</h3>
+    <p>The app tells Unity it is directed at children under 13, and Unity serves contextual ads only: no interest-based or personalised advertising, no profiling and no retargeting. The app does not request or use the advertising ID.</p>
+    <p>To deliver and count ads and to prevent fraud, the Unity Ads software in the app sends Unity technical information such as your IP address, device model, operating system, language and ad interactions (which ads were shown, tapped or watched to the end), along with diagnostic information. Unity uses it only as COPPA allows for supporting the internal operations of its service, as described in the <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a>. Information is encrypted while it is sent.</p>
+    <p>Odhuno does not sell your information and does not receive personal information about you from Google or Unity. Both give us only combined reports, such as how many ads were shown.</p>
   </section>
 
   <section>
@@ -134,7 +150,7 @@
     <ul>
       <li>no account, chat, social features or links to buy anything;</li>
       <li>no personal information is collected from children by Odhuno;</li>
-      <li>ads are non-personalised, rated for general audiences, and served by Google AdMob, which takes part in Google's Families Ads Program;</li>
+      <li>ads are non-personalised and suitable for children: Google AdMob (Google Play version) takes part in Google's Families Ads Program, and Unity Ads (Amazon Appstore version) serves contextual ads only for apps directed at children;</li>
       <li>the advertising ID is not collected.</li>
     </ul>
     <p>Parents or guardians with questions, or who want information about their child removed, can contact us at the address below.</p>
@@ -142,12 +158,12 @@
 
   <section>
     <h2>Keeping and deleting information</h2>
-    <p>Information stored on your phone stays there until you clear the app's storage or uninstall the app. Information collected by Google is kept and deleted according to Google's own policies. You can manage Google's use of advertising information through your Google account and your phone's ad settings.</p>
+    <p>Information stored on your phone stays there until you clear the app's storage or uninstall the app. Information collected by Google or Unity is kept and deleted according to their own policies. You can manage Google's use of advertising information through your Google account and your phone's ad settings; on Fire tablets, ad settings are under Settings › Security &amp; Privacy.</p>
   </section>
 
   <section>
     <h2>Your rights</h2>
-    <p>Depending on where you live, data protection laws such as the Kenya Data Protection Act 2019, the EU and UK General Data Protection Regulation and the California Consumer Privacy Act may give you rights to access, correct, delete or object to the use of your personal information. Because Odhuno does not hold personal information about you, requests about advertising data are best made to Google. You can also contact us and we will help where we can.</p>
+    <p>Depending on where you live, data protection laws such as the Kenya Data Protection Act 2019, the EU and UK General Data Protection Regulation and the California Consumer Privacy Act may give you rights to access, correct, delete or object to the use of your personal information. Because Odhuno does not hold personal information about you, requests about advertising data are best made to Google (Google Play version) or Unity (Amazon Appstore version). You can also contact us and we will help where we can.</p>
   </section>
 
   <section>
